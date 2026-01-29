@@ -1,12 +1,12 @@
 # Terraform Docker Demo App
 
-Simple Python Flask app for Terraform + Docker + EC2 demos.
+Simple Python Flask application for Terraform + Docker + EC2 demos.
 
 ## Endpoints
-- `/` → app info
-- `/health` → health check
+- `/` → Application info
+- `/health` → Health check
 
-## Local run
+## Run locally
 ```bash
 docker build -t my-app:1.0 .
 docker run -p 3000:3000 my-app:1.0
